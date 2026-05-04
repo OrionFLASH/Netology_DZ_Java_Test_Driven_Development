@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+
+log/
+.env
+.env.example
+__pycache__/
+*.tmp
+*.temp
